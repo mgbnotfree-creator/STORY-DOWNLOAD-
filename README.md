@@ -3,12 +3,9 @@
 <!-- 3D Glowing Neon Wave Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,40:302B63,75:8E2DE2,100:00F5FF&height=230&section=header&text=MGB%20POCKET%20FM%20BOT&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=⚡%203D%20ADVANCE%20M4A%20DOWNLOADER%20%7C%204-COLOR%20UI%20%7C%20OWNER%20LOCK%20⚡&descAlignY=62&descSize=16&animation=twinkling" width="100%"/>
 
-<!-- Animated 3D Bold Glowing Typing Banner -->
-<a href="https://t.me/mgb_coder_96">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=24&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&multiline=true&width=780&height=85&lines=🎧+ULTRA-FAST+POCKET+FM+M4A+DOWNLOADER;🎨+AUTO+4-COLOR+DYNAMIC+INLINE+BUTTONS;🔐+OWNER+LOCK+%2B+INSTANT+ZERO-COST+CACHE" alt="MGB Pocket FM Bot Glowing Banner" />
-</a>
 
-<br/>
+<img width="2048" height="2048" alt="1797572195481" src="https://github.com/user-attachments/assets/a7f9f858-f575-43b3-85d1-cb018d296717" />
+
 
 <!-- Glowing Tech & Feature Badges -->
 <p align="center">
